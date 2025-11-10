@@ -7,6 +7,7 @@ export default function RootLayout() {
     <ThemeProvider>
       <Stack>
         <Stack.Screen name="/" options={{ headerShown: false }} />
+        <Stack.Screen name="/profile" options={{ headerShown: false }} />
       </Stack>
     </ThemeProvider>
   );
