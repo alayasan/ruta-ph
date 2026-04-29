@@ -1,34 +1,11 @@
-import MapLibreGL from "@/lib/maplibre-init";
-import { StyleSheet, View } from "react-native";
-
-interface MapProps {
+// Type-only re-export for IDE support
+// Component automatically resolves to map.web.tsx or map.native.tsx via Expo platform extensions
+export type { Stop } from "@/types/routes";
+export interface MapProps {
   centerCoordinate: [number, number];
   zoomLevel: number;
+  onStopClick?: (stop: Record<string, any>) => void;
+  routePolyline?: [number, number][];
+  stops?: Record<string, any>[];
+  highlightedStops?: { start?: Record<string, any>; end?: Record<string, any> };
 }
-
-export default function Map({ centerCoordinate, zoomLevel }: MapProps) {
-  return (
-    <View style={styles.container}>
-      <MapLibreGL.MapView
-        style={styles.map}
-        mapStyle="https://tiles.openfreemap.org/styles/liberty"
-      >
-        <MapLibreGL.Camera
-          zoomLevel={zoomLevel}
-          centerCoordinate={centerCoordinate}
-          animationMode="flyTo"
-          animationDuration={0}
-        />
-      </MapLibreGL.MapView>
-    </View>
-  );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-  map: {
-    flex: 1,
-  },
-});

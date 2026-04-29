@@ -1,0 +1,205 @@
+{
+  "routes": [
+    {
+      "id": "r1-bulua",
+      "name": "Bulua",
+      "routeNumber": "R1",
+      "color": "#FF6B6B",
+      "description": "Westbound Terminal ↔ Agora Market City via Bulua & Limketkai",
+      "inboundDistance": 11.4,
+      "outboundDistance": 6.4,
+      "roundtripDistance": 17.8,
+      "verified": true,
+      "dataSource": "official",
+      "crowdsourceEdits": [],
+      "stops": [
+        {
+          "id": "r1-s1",
+          "name": "Westbound Terminal & Public Market",
+          "lat": 8.4766,
+          "lng": 124.6002,
+          "barangay": "Bonbon",
+          "landmark": "Public Market Area",
+          "sequenceNumber": 1
+        },
+        {
+          "id": "r1-s2",
+          "name": "Saarenas Avenue",
+          "lat": 8.48,
+          "lng": 124.61,
+          "barangay": "Carmen",
+          "landmark": "Saarenas Shopping Area",
+          "sequenceNumber": 2
+        },
+        {
+          "id": "r1-s3",
+          "name": "CM Recto Avenue",
+          "lat": 8.485,
+          "lng": 124.62,
+          "barangay": "Carmen",
+          "landmark": "CM Recto Main Street",
+          "sequenceNumber": 3
+        },
+        {
+          "id": "r1-s4",
+          "name": "Brgy. Bulua",
+          "lat": 8.4902,
+          "lng": 124.64,
+          "barangay": "Bulua",
+          "landmark": "Bulua Residential Area",
+          "sequenceNumber": 4
+        },
+        {
+          "id": "r1-s5",
+          "name": "Marcos Bridge",
+          "lat": 8.485,
+          "lng": 124.63,
+          "barangay": "Cugman",
+          "landmark": "Marcos Bridge (Cagayan River)",
+          "sequenceNumber": 5
+        },
+        {
+          "id": "r1-s6",
+          "name": "Limketkai Drive",
+          "lat": 8.492,
+          "lng": 124.652,
+          "barangay": "Lapasan",
+          "landmark": "Limketkai Center Mall",
+          "sequenceNumber": 6
+        },
+        {
+          "id": "r1-s7",
+          "name": "Valenzuela Avenue",
+          "lat": 8.475,
+          "lng": 124.665,
+          "barangay": "Gusa",
+          "landmark": "Valenzuela Commercial Area",
+          "sequenceNumber": 7
+        },
+        {
+          "id": "r1-s8",
+          "name": "Agora Market City & Terminal",
+          "lat": 8.47,
+          "lng": 124.68,
+          "barangay": "Macabalan",
+          "landmark": "Eastbound Terminal & Agora Market",
+          "sequenceNumber": 8
+        }
+      ]
+    },
+    {
+      "id": "r2-calaanan",
+      "name": "Calaanan",
+      "routeNumber": "R2",
+      "color": "#4ECDC4",
+      "description": "Calaanan (Relocation) ↔ Cogon Public Market",
+      "inboundDistance": 9.2,
+      "outboundDistance": 9.3,
+      "roundtripDistance": 18.5,
+      "verified": true,
+      "dataSource": "official",
+      "crowdsourceEdits": [],
+      "stops": [
+        {
+          "id": "r2-s1",
+          "name": "Calaanan (Relocation)",
+          "lat": 8.51,
+          "lng": 124.615,
+          "barangay": "Canitoan",
+          "landmark": "Calaanan Terminal Area",
+          "sequenceNumber": 1
+        },
+        {
+          "id": "r2-s2",
+          "name": "Calaanan Road",
+          "lat": 8.5,
+          "lng": 124.612,
+          "barangay": "Canitoan",
+          "landmark": "Calaanan Road",
+          "sequenceNumber": 2
+        },
+        {
+          "id": "r2-s3",
+          "name": "Macapagal Road",
+          "lat": 8.49,
+          "lng": 124.61,
+          "barangay": "Lapasan",
+          "landmark": "Macapagal Road",
+          "sequenceNumber": 3
+        },
+        {
+          "id": "r2-s4",
+          "name": "C. Diel Street",
+          "lat": 8.485,
+          "lng": 124.608,
+          "barangay": "Lapasan",
+          "landmark": "C. Diel Street",
+          "sequenceNumber": 4
+        },
+        {
+          "id": "r2-s5",
+          "name": "Masterson Avenue",
+          "lat": 8.48,
+          "lng": 124.612,
+          "barangay": "Cugman",
+          "landmark": "Masterson Avenue",
+          "sequenceNumber": 5
+        },
+        {
+          "id": "r2-s6",
+          "name": "Kagay-an Bridge",
+          "lat": 8.475,
+          "lng": 124.625,
+          "barangay": "Gusa",
+          "landmark": "Kagay-an Bridge",
+          "sequenceNumber": 6
+        },
+        {
+          "id": "r2-s7",
+          "name": "Rodelsa Circle",
+          "lat": 8.47,
+          "lng": 124.635,
+          "barangay": "Gusa",
+          "landmark": "Rodelsa Circle",
+          "sequenceNumber": 7
+        },
+        {
+          "id": "r2-s8",
+          "name": "Tomas Saco Street",
+          "lat": 8.465,
+          "lng": 124.645,
+          "barangay": "Nazareth",
+          "landmark": "Tomas Saco Street",
+          "sequenceNumber": 8
+        },
+        {
+          "id": "r2-s9",
+          "name": "Nazareth Area (16th-22nd Streets)",
+          "lat": 8.468,
+          "lng": 124.65,
+          "barangay": "Nazareth",
+          "landmark": "Nazareth Commercial District",
+          "sequenceNumber": 9
+        },
+        {
+          "id": "r2-s10",
+          "name": "Hayes Street",
+          "lat": 8.47,
+          "lng": 124.655,
+          "barangay": "Nazareth",
+          "landmark": "Hayes Street",
+          "sequenceNumber": 10
+        },
+        {
+          "id": "r2-s11",
+          "name": "Cogon Public Market",
+          "lat": 8.465,
+          "lng": 124.66,
+          "barangay": "Consolacion",
+          "landmark": "Cogon Public Market",
+          "sequenceNumber": 11
+        }
+      ]
+    }
+  ]
+}
