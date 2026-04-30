@@ -6,11 +6,11 @@
   "importAlias": "@",
   "tailwind": {
     "config": "tailwind.config.js",
-    "css": "global.scss",
+    "css": "src/global.scss",
     "baseColor": "slate"
   },
   "aliases": {
-    "components": "@/components",
-    "utils": "@/lib"
+    "components": "src/components",
+    "utils": "src/lib"
   }
 }
